@@ -1,0 +1,40 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Frostbiten",
+      "original_title": "Frostbiten",
+      "release_year": 2006,
+      "duration_minutes": 98,
+      "genres": ["Horror", "Comedy"],
+      "language": "sv",
+      "country": ["Sweden"],
+      "director": { "id": 201, "name": "Anders Banke" },
+      "cast": [
+        { "actor_id": 101, "name": "Petra Nielsen", "role": "Annika Wallén" },
+        { "actor_id": 102, "name": "Carl-Åke Eriksson", "role": "Prof. Gerhard Beckert" },
+        { "actor_id": 103, "name": "Grete Havnesköld", "role": "Saga Wallén" },
+        { "actor_id": 104, "name": "Emma Åberg", "role": "Vega" },
+        { "actor_id": 105, "name": "Jonas Lawes", "role": "Robert" },
+        { "actor_id": 106, "name": "Niklas Grönberg", "role": "John" },
+        { "actor_id": 107, "name": "Gustav Johansson", "role": "Joel" },
+        { "actor_id": 108, "name": "Linnea Jonsson", "role": "Cissi" },
+        { "actor_id": 109, "name": "Nour El-Refai", "role": "Cornelia" },
+        { "actor_id": 110, "name": "Jonas Karlström", "role": "Sebastian" },
+        { "actor_id": 111, "name": "Måns Nathanaelson", "role": "Lukas" },
+        { "actor_id": 112, "name": "Mikael Göransson", "role": "Jacob" },
+        { "actor_id": 113, "name": "Anna Lindholm", "role": "Mona" },
+        { "actor_id": 114, "name": "Malin Levanon", "role": "Ukrainian Vampire" },
+        { "actor_id": 115, "name": "Sara Arnia", "role": "Kajsa Falk" },
+        { "actor_id": 116, "name": "Erik Dalin", "role": "Sander Carlsson" },
+        { "actor_id": 117, "name": "Thomas Hedengran", "role": "Doctor" },
+        { "actor_id": 118, "name": "Björn Andersson", "role": "Dr. Nilsson" }
+      ],
+      "ratings": {
+        "imdb": 5.4
+      },
+      "description": "Comedy horror film directed by Anders Banke and written by Daniel Ojanlatva. The story takes place in a small town in northern Sweden in midwinter, where the cold and short daylight make the setting ideal for vampires hunting townspeople. It is Sweden's first vampire movie.",
+      "poster_url": "public/assets/images/1.jpeg"
+    }
+  ]
+}
