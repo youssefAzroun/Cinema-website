@@ -1,0 +1,7 @@
+/* image 68 */
+
+position: absolute;
+width: 400px;
+height: 600px;
+
+background: url(image.png);
