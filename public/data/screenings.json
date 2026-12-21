@@ -1,0 +1,20 @@
+{
+  "locations": [
+    { "id": 1, "name": "Biograf", "type": "indoor" },
+    { "id": 2, "name": "Utebio", "type": "outdoor" }
+  ],
+  "screenings": [
+    {
+      "id": 1,
+      "movie_id": 1,
+      "location_id": 1,
+      "weekdays": ["monday", "wednesday", "friday"],
+      "start_time": "19:00",
+      "duration_minutes": 98,
+      "audio_language": "sv",
+      "subtitle_languages": ["en"],
+      "price": 130,
+      "currency": "SEK",
+    }
+  ]
+}
