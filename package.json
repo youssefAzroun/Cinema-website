@@ -1,0 +1,29 @@
+{
+  "name": "cinema-website",
+  "version": "1.0.0",
+  "description": "- [Definition of Ready](docs/Definition-of-Ready.md)\r - [QA and Definition of Done](docs/QA.md)\r - [Code rules and structure](docs/code-rules-n-structure.md)\r - [Roles](docs/roles.md/)\r - [User stories](docs/user-stories.md)",
+  "main": "./src/scripts/main.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "jest --passWithNoTests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:youssefAzroun/Cinema-website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "jest-environment-jsdom": "^30.5.2",
+    "sass": "^1.109.0",
+    "vite": "^8.4.5"
+  }
+}
