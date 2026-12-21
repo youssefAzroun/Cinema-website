@@ -15,6 +15,8 @@
       "subtitle_languages": ["en"],
       "price": 130,
       "currency": "SEK",
+      "valid_from": "2026-12-28",
+      "valid_to": "2027-01-03"
     }
   ]
 }
