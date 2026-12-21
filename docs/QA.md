@@ -17,13 +17,13 @@ A card is done when:
 
 ## PR workflow
 
-0. Before opening a PR, the developer tests the card and runs `npm run lint:check` and `npm run format:check` locally.
-1. The developer creates a PR with the Jira ID in the title, makes sure the branch is up to date with `main` with no conflicts, and moves the card to "In Review".
-2. Youssef reviews the PR. Everyone aiming for VG also reviews at least 4 PRs.
-3. Youssef merges the PR.
-4. QA tests it on GitHub Pages against the acceptance criteria and the DoD.
-5. If QA finds bugs, QA creates a bug card in Jira and the card goes back to "In Progress".
-6. When the DoD is met, QA moves the card to "Done".
+1. Before opening a PR, the developer tests the card and runs npm run lint:check and npm run format:check locally.
+2. The developer creates a PR with the Jira ID in the title, makes sure the branch is up to date with main with no conflicts, and moves the card to "In Review".
+3. Youssef reviews the PR. Everyone aiming for VG also reviews at least 4 PRs.
+4. Youssef merges the PR.
+5. QA tests it on GitHub Pages against the acceptance criteria and the DoD.
+6. If QA finds bugs, QA creates a bug card in Jira and the card goes back to "In Progress".
+7. When the DoD is met, QA moves the card to "Done".
 
 ## Naming
 
