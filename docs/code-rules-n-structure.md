@@ -71,6 +71,12 @@
 ```text
 biograf-hemsida/
 ├── public/
+    ├── Definition-of-Ready.md 
+    ├── QA.md     
+    ├── code-rules-n-structure.md     
+    ├── roles.md 
+    └── user-stories.md
+├── public/
 │   ├── assets/
 │   │   └── images/
 │   └── data/
