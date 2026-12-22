@@ -1,0 +1,29 @@
+{
+  "header": {
+    "homeLabel": "Till startsidan",
+    "title": "Biograf Kebnekaise",
+    "searchLabel": "Sök film",
+    "menuLabel": "Öppna meny",
+    "languageLabel": "Välj språk"
+  },
+  "nav": {
+    "films": "Filmer",
+    "outdoor": "Utebio",
+    "events": "Evenemang",
+    "bistro": "Bistro",
+    "about": "Om oss",
+    "contact": "Kontakt"
+  },
+  "footer": {
+    "navHeading": "Navigation",
+    "films": "Filmer",
+    "tickets": "Biljetter",
+    "bistro": "Bistro",
+    "events": "Evenemang",
+    "outdoor": "Utomhusbiograf",
+    "contact": "Kontakta oss",
+    "about": "Om oss",
+    "socialHeading": "Sociala medier",
+    "addressHeading": "Besöksadress"
+  }
+}
