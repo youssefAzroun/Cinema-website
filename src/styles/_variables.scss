@@ -53,9 +53,9 @@ $breakpoint-lg: 80rem; // 1280px
 
 //Mixins
 @mixin flex-center {
-display: flex;
-justify-content: center;
-align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 @mixin tablet {
