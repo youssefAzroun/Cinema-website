@@ -10,7 +10,11 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "jest --passWithNoTests"
+    "test": "jest --passWithNoTests",
+    "lint:check": "eslint .",
+    "lint": "eslint . --fix",
+    "format:check": "prettier --check .",
+    "format": "prettier --write ."
   },
   "repository": {
     "type": "git",
@@ -21,8 +25,11 @@
   "license": "ISC",
   "type": "module",
   "devDependencies": {
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
+    "prettier": "^3.10.3",
     "sass": "^1.109.0",
     "vite": "^8.4.5"
   }

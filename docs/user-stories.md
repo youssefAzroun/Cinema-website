@@ -1,21 +1,28 @@
-#### Rubrik: Kort och tydligt 
+#### Rubrik: Kort och tydligt
+
 #### Bakgrund/scenario: Varför finns kortet?
+
 #### Beskrivning: Vad ska kortet göra?
+
 #### Omfattning: Vad ingår? Vad ingår inte?
 
 ## Acceptanskriterier
+
 - [ ] Kriterium #1
 - [ ] Kriterium #2
 
 ## Test
+
 **Given**  
 **When**  
-**Then**  
+**Then**
 
 ## Övrigt
+
 Andra beroenden, begränsningar eller liknande.
 
 ---
+
 <details>
 <summary>Sökfunktion av filmer</summary>
 
@@ -66,8 +73,11 @@ Denna funktion kan endast utföras efter att API:et med filmer har laddats in ko
 # Template in English
 
 ## Headline: Short and clear.
+
 ## Background/scenario: Why does the card exist?
+
 ## Description: What is the card supposed to do?
+
 ## Scope: What is included? What is not included?
 
 ## Acceptance criteria
@@ -79,7 +89,7 @@ Denna funktion kan endast utföras efter att API:et med filmer har laddats in ko
 
 **Given**  
 **When**  
-**Then**  
+**Then**
 
 ## Other
 
@@ -89,7 +99,6 @@ Other dependencies, limitations, or similar.
 
 <details>
 <summary>Example: Movie search function</summary>
-
 
 ## Background/scenario
 
