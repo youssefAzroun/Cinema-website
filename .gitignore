@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+css/
+
+# Test coverage
+coverage/
+*.lcov
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Editor and system files
+.vscode/
+.idea/
+*.suo
+*.user
+*.code-workspace
+.DS_Store
+Thumbs.db
