@@ -19,8 +19,8 @@ A card is done when:
 
 1. Before opening a PR, the developer tests the card and runs npm run lint:check and npm run format:check locally.
 2. The developer creates a PR with the Jira ID in the title, makes sure the branch is up to date with main with no conflicts, and moves the card to "In Review".
-3. Youssef reviews the PR. Everyone aiming for VG also reviews at least 4 PRs.
-4. Youssef merges the PR.
+3. 2 in team reviews the PR. Everyone aiming for VG also reviews at least 4 PRs.
+4. When 2 reviews is approved everyone in team can merge the PR.
 5. QA tests it on GitHub Pages against the acceptance criteria and the DoD.
 6. If QA finds bugs, QA creates a bug card in Jira and the card goes back to "In Progress".
 7. When the DoD is met, QA moves the card to "Done".
