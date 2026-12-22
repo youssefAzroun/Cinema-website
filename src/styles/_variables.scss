@@ -1,0 +1,22 @@
+//Color palettes
+$forest-dark: #292C29;
+$cream: #E7E4D9;
+$sage: #858E83;
+$wood-dark: #41443D;    
+$moss: #526354;   
+$ember: #A65E3C;   
+
+// Roles: what the color is used for in the base design, dark mode [standard]
+$color-bg: $forest-dark;
+$color-surface: $wood-dark;
+$color-text: $cream;
+$color-text-muted: $sage;
+$color-primary: $moss;
+$color-accent: $ember;
+
+//Roles-inverted: what the color is used for in the base design, light mode
+$color-bg-light: $cream;
+$color-surface-light: $sage;
+$color-text-light: $forest-dark;
+$color-text-muted-light: $moss;
+$color-primary-light: $wood-dark;
