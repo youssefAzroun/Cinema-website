@@ -1,13 +1,16 @@
 # QA and Definition of Done
 
-v4 – 21 Dec 2026
+**Author:** Ashkan (QA & Definition of Done)
+**Version:** v5 – 22 Dec 2026
+
+Questions or changes to this document: ask the author first please.
 
 ## Definition of Done
 
 A card is done when:
 
 - The acceptance criteria are met.
-- The PR has been reviewed and approved (by Youssef).
+- The PR has been reviewed and approved by at least 2 team members.
 - `npm run lint:check` and `npm run format:check` pass.
 - `npm run test` passes (if the card has tests).
 - There are no errors in the console.
@@ -17,10 +20,10 @@ A card is done when:
 
 ## PR workflow
 
-1. Before opening a PR, the developer tests the card and runs npm run lint:check and npm run format:check locally.
-2. The developer creates a PR with the Jira ID in the title, makes sure the branch is up to date with main with no conflicts, and moves the card to "In Review".
-3. 2 in team reviews the PR. Everyone aiming for VG also reviews at least 4 PRs.
-4. When 2 reviews is approved everyone in team can merge the PR.
+1. Before opening a PR, the developer tests the card and runs `npm run lint:check` and `npm run format:check` locally.
+2. The developer creates a PR with the Jira ID in the title, makes sure the branch is up to date with `main` with no conflicts, and moves the card to "In Review".
+3. At least 2 team members review and approve the PR. Everyone aiming for VG also reviews at least 4 PRs.
+4. When the PR has 2 approvals, anyone in the team can merge it.
 5. QA tests it on GitHub Pages against the acceptance criteria and the DoD.
 6. If QA finds bugs, QA creates a bug card in Jira and the card goes back to "In Progress".
 7. When the DoD is met, QA moves the card to "Done".
@@ -57,3 +60,12 @@ Contrast, accessibility and SEO are tested with Lighthouse (Chrome DevTools) on 
 - After merge: a Jira bug card describing what happened, where, and how to reproduce it.
 
 Quality is the whole team's responsibility.
+
+## Version history
+
+| Version | Date        | Change                                                                                        |
+| ------- | ----------- | --------------------------------------------------------------------------------------------- |
+| v1      | 15 Dec 2026 | First QA & DoD proposal by Ashkan, posted in Slack.                                           |
+| v2–v3   | 16 Dec 2026 | PR flow agreed with Youssef and the team; accessibility and SEO rules added.                  |
+| v4      | 21 Dec 2026 | Self-test step, `npm run test`, naming rules and Lighthouse section added.                    |
+| v5      | 22 Dec 2026 | Merge rule from the 22 Dec stand-up: 2 approvals, anyone in the team can merge. Author added. |
