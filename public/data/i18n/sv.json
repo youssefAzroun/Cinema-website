@@ -1,15 +1,22 @@
 {
   "header": {
-    "homeLabel": "Till startsidan",
-    "title": "Biograf Kebnekaise",
-    "searchLabel": "Sök film",
+    "toolsLabel": "Snabbmeny",
+    "searchLabel": "Sök",
     "menuLabel": "Öppna meny",
+    "brandKicker": "BIOGRAF",
+    "title": "KEBNEKAISE",
+    "actionsLabel": "Biljetter och filmer",
+    "bookTickets": "Boka biljetter",
+    "showAllFilms": "Visa alla filmer",
+    "description": "Välkommen till Biograf Kebnekaise. Här hittar du aktuella filmer, evenemang och allt du behöver för nästa biobesök.",
     "languageLabel": "Välj språk"
   },
   "nav": {
+    "label": "Huvudmeny",
+    "home": "Startsida",
     "films": "Filmer",
     "outdoor": "Utebio",
-    "events": "Evenemang",
+    "events": "Events",
     "bistro": "Bistro",
     "about": "Om oss",
     "contact": "Kontakt"
