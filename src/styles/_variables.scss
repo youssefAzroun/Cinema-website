@@ -1,0 +1,71 @@
+//Color palettes
+$forest-dark: #292c29;
+$cream: #e7e4d9;
+$sage: #858e83;
+$wood-dark: #41443d;
+$moss: #526354;
+$ember: #a65e3c;
+
+// Roles: what the color is used for in the base design, dark mode [standard]
+$color-bg: $forest-dark;
+$color-surface: $wood-dark;
+$color-text: $cream;
+$color-text-muted: $sage;
+$color-primary: $moss;
+$color-accent: $ember;
+
+//Roles-inverted: what the color is used for in the base design, light mode
+$color-bg-light: $cream;
+$color-surface-light: $sage;
+$color-text-light: $forest-dark;
+$color-text-muted-light: $moss;
+$color-primary-light: $wood-dark;
+
+//Fonts
+$title-font: 'DM Serif Display', serif;
+$text-font: 'Manrope', sans-serif;
+$button-font: 'Manrope', sans-serif;
+
+$font-weight-regular: 400;
+$font-weight-medium-bold: 500;
+$font-weight-semi-bold: 600;
+$font-weight-bold: 700;
+$font-weight-extra-bold: 800;
+
+$font-size-small: 0.875rem; // 14px
+$font-size-base: 1rem; // 16px
+$font-size-large: 1.25rem; // 20px
+$font-size-title: 2rem; // 32px
+
+$line-height-title: 1.2;
+$line-height-body: 1.5;
+
+// Spacing
+$space-xs: 0.25rem;
+$space-sm: 0.5rem;
+$space-md: 1rem;
+$space-lg: 2rem;
+$space-xl: 4rem;
+
+//Mobile breakpoints for medium and large screens.
+$breakpoint-md: 48rem; // 768px
+$breakpoint-lg: 80rem; // 1280px
+
+//Mixins
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin tablet {
+  @media (min-width: $breakpoint-md) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: $breakpoint-lg) {
+    @content;
+  }
+}

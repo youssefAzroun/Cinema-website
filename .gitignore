@@ -22,3 +22,6 @@ coverage/
 *.code-workspace
 .DS_Store
 Thumbs.db
+
+# Temp workspace files
+temp.html
