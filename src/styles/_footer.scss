@@ -7,11 +7,16 @@
   color: $color-text;
   font-family: $text-font;
   font-size: $font-size-small;
-
   padding: 1rem;
+
+
+  p {
+    font-weight: bold;
+  }
 
   ul {
     list-style: none;
+    white-space: inherit;   
   }
 
   a {
@@ -21,9 +26,13 @@
     &:hover,
     &:focus-visible,
     &[aria-current='page'] {
-      color: $color-accent;
+      color: $forest-dark;
     }
   }
+}
+
+.footer-contact {
+  margin-top: 1rem;
 }
 
 .footer-socials {
@@ -31,10 +40,15 @@
   z-index: 1;
 }
 
-.footer-adress {
+.footer-address {
   grid-column: 2/3;
-  margin-top: -5rem;
+  margin-top: -7rem;
   z-index: 1;
+  white-space: pre-line;
+
+  address {
+    margin: -3rem 0 -1rem;
+  }
 }
 
 .footer-signpost {
