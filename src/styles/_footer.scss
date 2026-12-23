@@ -1,6 +1,6 @@
 @use 'variables' as *;
 
-.footer{
+.footer {
   display: grid;
   grid-template-columns: 40% 40% auto;
   background-color: $moss;
@@ -10,11 +10,11 @@
 
   padding: 1rem;
 
-  ul{
+  ul {
     list-style: none;
   }
 
-  a{
+  a {
     text-decoration: none;
     color: $color-text;
 
@@ -26,18 +26,18 @@
   }
 }
 
-.footer-socials{
+.footer-socials {
   grid-column: 2/3;
   z-index: 1;
 }
 
-.footer-adress{
+.footer-adress {
   grid-column: 2/3;
   margin-top: -5rem;
   z-index: 1;
 }
 
-.footer-signpost{
+.footer-signpost {
   position: absolute;
   right: -7.5rem;
 }
