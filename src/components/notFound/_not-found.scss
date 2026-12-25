@@ -1,0 +1,103 @@
+@use '../../styles/variables' as *;
+
+.not-found {
+  display: flex;
+  min-height: 100vh;
+  padding: $space-xl clamp(1.5rem, 8vw, 7rem);
+  flex-direction: column;
+  justify-content: center;
+  background: $color-bg;
+  color: $color-text;
+
+  &__inner {
+    width: min(100%, 38.75rem);
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  &__code {
+    margin: 0 0 $space-sm;
+    font-family: $title-font;
+    font-size: clamp(5rem, 18vw, 9rem);
+    line-height: 1;
+    letter-spacing: -0.045em;
+    color: $color-accent;
+  }
+
+  &__title {
+    margin: 0 0 $space-md;
+    font-family: $title-font;
+    font-size: clamp(2rem, 6vw, 3rem);
+    font-weight: $font-weight-regular;
+    line-height: $line-height-title;
+    letter-spacing: -0.045em;
+  }
+
+  &__text {
+    max-width: 31.25rem;
+    margin: 0 auto $space-lg;
+    color: $color-text-muted;
+    font-size: $font-size-base;
+    line-height: 1.55;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 1.375rem;
+    justify-content: center;
+  }
+}
+
+.not-found .btn {
+  display: inline-flex;
+  min-height: 2.875rem;
+  align-items: center;
+  padding: 0.5rem 1.25rem;
+  border: 0.125rem solid $color-text;
+  background: transparent;
+  color: $color-text;
+  font-family: $button-font;
+  font-size: 1.0625rem;
+  font-weight: $font-weight-bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color 160ms ease,
+    color 160ms ease,
+    border-color 160ms ease;
+
+  &:hover,
+  &:focus-visible {
+    background: $color-text;
+    color: $color-bg;
+  }
+}
+
+.not-found .btn--primary {
+  border-color: $color-accent;
+  background: $color-accent;
+  color: $color-text;
+
+  &:hover,
+  &:focus-visible {
+    border-color: $color-text;
+    background: $color-text;
+    color: $color-bg;
+  }
+}
+
+@media (max-width: 37.5rem) {
+  .not-found {
+    min-height: 100svh;
+    padding: $space-lg 1.375rem;
+  }
+
+  .not-found__code {
+    font-size: clamp(4rem, 24vw, 6rem);
+  }
+
+  .not-found .btn {
+    font-size: 0.9375rem;
+  }
+}
