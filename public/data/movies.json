@@ -6,6 +6,7 @@
       "original_title": "Frostbiten",
       "release_year": 2006,
       "duration_minutes": 98,
+      "age_restriction": 15,
       "genres": ["Horror", "Comedy"],
       "language": "sv",
       "country": ["Sweden"],
@@ -17,9 +18,7 @@
         { "actor_id": 104, "name": "Emma Åberg", "role": "Vega" },
         { "actor_id": 105, "name": "Jonas Lawes", "role": "Robert" }
       ],
-      "ratings": {
-        "imdb": 5.4
-      },
+      "ratings": { "imdb": 5.4 },
       "description": "Comedy horror film directed by Anders Banke and written by Daniel Ojanlatva. The story takes place in a small town in northern Sweden in midwinter, where the cold and short daylight make the setting ideal for vampires hunting townspeople. It is Sweden's first vampire movie.",
       "poster_url": "/assets/movies/images/1.png"
     },
@@ -29,6 +28,7 @@
       "original_title": "Død snø",
       "release_year": 2009,
       "duration_minutes": 91,
+      "age_restriction": 15,
       "genres": ["Horror", "Comedy"],
       "language": "no",
       "country": ["Norway"],
@@ -40,9 +40,7 @@
         { "actor_id": 204, "name": "Vegar Hoel", "role": "Martin" },
         { "actor_id": 205, "name": "Stig Frode Henriksen", "role": "Roy" }
       ],
-      "ratings": {
-        "imdb": 6.3
-      },
+      "ratings": { "imdb": 6.3 },
       "description": "Norwegian horror comedy directed by Tommy Wirkola and written by Wirkola and Stig Frode Henriksen. A ski vacation turns horrific for a group of medical students when they are confronted by an army of Nazi zombies in the snowy mountains of northern Norway.",
       "poster_url": "/assets/movies/images/2.png"
     },
@@ -52,6 +50,7 @@
       "original_title": "Brain Freeze",
       "release_year": 2021,
       "duration_minutes": 91,
+      "age_restriction": 15,
       "genres": ["Horror", "Comedy"],
       "language": "fr",
       "country": ["Canada"],
@@ -63,9 +62,7 @@
         { "actor_id": 304, "name": "Anne-Élisabeth Bossé", "role": "Josée" },
         { "actor_id": 305, "name": "Claudia Ferri", "role": "Camila" }
       ],
-      "ratings": {
-        "imdb": 4.9
-      },
+      "ratings": { "imdb": 4.9 },
       "description": "French-Canadian horror comedy written, directed and scored by Julien Knafo. In a gated community in Montreal, an experimental fertilizer that melts the snow so the golf course can stay open all winter contaminates the water supply and turns residents into zombies. Teenager André teams up with survivalist Dan to protect themselves and André's baby sister Annie. It is a satire of class warfare and opened the 2021 Fantasia Film Festival.",
       "poster_url": "/assets/movies/images/3.png"
     },
@@ -75,6 +72,7 @@
       "original_title": "Wairudo Zero",
       "release_year": 1999,
       "duration_minutes": 98,
+      "age_restriction": 15,
       "genres": ["Horror", "Comedy", "Music", "Sci-Fi"],
       "language": "ja",
       "country": ["Japan"],
@@ -86,18 +84,17 @@
         { "actor_id": 404, "name": "Masashi Endô", "role": "Ace" },
         { "actor_id": 405, "name": "Kwancharu Shitichai", "role": "Tobio" }
       ],
-      "ratings": {
-        "imdb": 6.3
-      },
+      "ratings": { "imdb": 6.3 },
       "description": "Japanese zombie horror comedy directed by Tetsuro Takeuchi and written by Satoshi Takagi and Takeuchi. Only the legendary garage rock band Guitar Wolf can stand between a race of aliens and an army of zombies threatening to destroy the earth.",
       "poster_url": "/assets/movies/images/4.png"
-    }, 
+    },
     {
       "id": 5,
       "title": "Alive",
       "original_title": "Alive",
       "release_year": 1993,
       "duration_minutes": 128,
+      "age_restriction": 15,
       "genres": ["Survival", "Thriller"],
       "language": "en",
       "country": ["United States", "Canada"],
@@ -109,18 +106,17 @@
         { "actor_id": 504, "name": "Bruce Ramsay", "role": "Carlitos Páez" },
         { "actor_id": 505, "name": "John Newton", "role": "Antonio 'Tintín' Vizintín" }
       ],
-      "ratings": {
-        "imdb": 7.1
-      },
+      "ratings": { "imdb": 7.1 },
       "description": "Survival drama directed by Frank Marshall and written by John Patrick Shanley, based on Piers Paul Read's book about the 1972 Andes flight disaster. After their plane crash-lands in the snowswept Andes, a Uruguayan rugby team has no choice but to turn to desperate measures in order to survive.",
       "poster_url": "/assets/movies/images/5.png"
-    }, 
+    },
     {
       "id": 6,
       "title": "Escape Room",
       "original_title": "Escape Room",
       "release_year": 2019,
       "duration_minutes": 99,
+      "age_restriction": 15,
       "genres": ["Survival", "Thriller"],
       "language": "en",
       "country": ["United States", "South Africa"],
@@ -132,18 +128,17 @@
         { "actor_id": 604, "name": "Tyler Labine", "role": "Mike Nolan" },
         { "actor_id": 605, "name": "Deborah Ann Woll", "role": "Amanda Harper" }
       ],
-      "ratings": {
-        "imdb": 6.4
-      },
+      "ratings": { "imdb": 6.4 },
       "description": "Psychological horror thriller directed by Adam Robitel and written by Bragi F. Schut and Maria Melnik. Six strangers find themselves in a maze of deadly mystery rooms and must use their wits to survive.",
       "poster_url": "/assets/movies/images/6.png"
-    }, 
+    },
     {
       "id": 7,
       "title": "Everest",
       "original_title": "Everest",
       "release_year": 2015,
       "duration_minutes": 121,
+      "age_restriction": 11,
       "genres": ["Adventure", "Biography", "Survival", "Thriller"],
       "language": "en",
       "country": ["United Kingdom", "Iceland", "United States", "Italy"],
@@ -155,9 +150,7 @@
         { "actor_id": 704, "name": "Martin Henderson", "role": "Andy 'Harold' Harris" },
         { "actor_id": 705, "name": "Tom Goodman-Hill", "role": "Neal Beidleman" }
       ],
-      "ratings": {
-        "imdb": 7.1
-      },
+      "ratings": { "imdb": 7.1 },
       "description": "Survival drama directed by Baltasar Kormákur and written by William Nicholson and Simon Beaufoy. On May 10, 1996, mountain guides Rob Hall and Scott Fischer combine their expedition teams for a final ascent to the summit of Mount Everest. With little warning, a storm strikes the mountain and the climbers must now battle to survive.",
       "poster_url": "/assets/movies/images/7.png"
     },
@@ -167,6 +160,7 @@
       "original_title": "Frozen",
       "release_year": 2010,
       "duration_minutes": 93,
+      "age_restriction": 15,
       "genres": ["Adventure", "Thriller", "Survival"],
       "language": "en",
       "country": ["United States"],
@@ -178,9 +172,7 @@
         { "actor_id": 804, "name": "Ed Ackerman", "role": "Jason" },
         { "actor_id": 805, "name": "Rileah Vanderbilt", "role": "Shannon" }
       ],
-      "ratings": {
-        "imdb": 6.1
-      },
+      "ratings": { "imdb": 6.1 },
       "description": "Survival thriller written and directed by Adam Green. Three skiers stranded on a chairlift are forced to make life-or-death choices, which prove more perilous than staying put and freezing to death.",
       "poster_url": "/assets/movies/images/8.png"
     },
@@ -190,6 +182,7 @@
       "original_title": "Switch",
       "release_year": 2007,
       "duration_minutes": 90,
+      "age_restriction": 11,
       "genres": ["Action", "Drama", "Sport"],
       "language": "no",
       "country": ["Norway"],
@@ -211,6 +204,7 @@
       "original_title": "Hinomaru Soul: Heroes Behind the Scenes",
       "release_year": 2021,
       "duration_minutes": 114,
+      "age_restriction": 7,
       "genres": ["Biography", "Drama", "Sport"],
       "language": "ja",
       "country": ["Japan"],
@@ -232,6 +226,7 @@
       "original_title": "The Crash Reel",
       "release_year": 2013,
       "duration_minutes": 108,
+      "age_restriction": 11,
       "genres": ["Documentary", "Biography", "Sport"],
       "language": "en",
       "country": ["United States"],
@@ -253,6 +248,7 @@
       "original_title": "The Man Who Skied Down Everest",
       "release_year": 1975,
       "duration_minutes": 86,
+      "age_restriction": 7,
       "genres": ["Documentary", "Sport"],
       "language": "en",
       "country": ["Canada", "Japan", "United States"],
@@ -274,6 +270,7 @@
       "original_title": "Stöld",
       "release_year": 2024,
       "duration_minutes": 105,
+      "age_restriction": 15,
       "genres": ["Drama", "Thriller", "Norrbotten"],
       "language": "sv",
       "country": ["Sweden"],
@@ -295,6 +292,7 @@
       "original_title": "Sameblod",
       "release_year": 2016,
       "duration_minutes": 110,
+      "age_restriction": 11,
       "genres": ["Drama", "History", "Norrbotten"],
       "language": "sv",
       "country": ["Sweden", "Norway", "Denmark"],
@@ -316,6 +314,7 @@
       "original_title": "Jägarna",
       "release_year": 1996,
       "duration_minutes": 113,
+      "age_restriction": 15,
       "genres": ["Crime", "Thriller", "Norrbotten"],
       "language": "sv",
       "country": ["Sweden"],
@@ -337,6 +336,7 @@
       "original_title": "Flocken",
       "release_year": 2015,
       "duration_minutes": 110,
+      "age_restriction": 15,
       "genres": ["Drama", "Thriller", "Norrbotten"],
       "language": "sv",
       "country": ["Sweden"],
@@ -358,6 +358,7 @@
       "original_title": "La marche de l'empereur",
       "release_year": 2005,
       "duration_minutes": 80,
+      "age_restriction": 0,
       "genres": ["Documentary", "Family"],
       "language": "fr",
       "country": ["France", "United States"],
@@ -379,6 +380,7 @@
       "original_title": "Grizzly Man",
       "release_year": 2005,
       "duration_minutes": 103,
+      "age_restriction": 11,
       "genres": ["Documentary", "Biography"],
       "language": "en",
       "country": ["United States"],
@@ -400,6 +402,7 @@
       "original_title": "Encounters at the End of the World",
       "release_year": 2007,
       "duration_minutes": 99,
+      "age_restriction": 7,
       "genres": ["Documentary"],
       "language": "en",
       "country": ["United States"],
@@ -421,6 +424,7 @@
       "original_title": "Frozen Planet",
       "release_year": 2011,
       "duration_minutes": 60,
+      "age_restriction": 0,
       "genres": ["Documentary"],
       "language": "en",
       "country": ["United Kingdom", "United States"],
