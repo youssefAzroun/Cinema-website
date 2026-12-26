@@ -16,6 +16,7 @@ body {
   background-color: $color-bg;
   font-family: $text-font;
   line-height: $line-height-body;
+  overflow-x: hidden;
 }
 
 h1,
