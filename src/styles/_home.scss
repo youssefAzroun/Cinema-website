@@ -1,1 +1,62 @@
 @use 'variables' as *;
+
+.bistro-section {
+  margin: $space-lg;
+  width: 95%;
+  font-size: $font-size-small;
+  color: $cream;
+}
+
+.bistro-card {
+  @include flex-center;
+  gap: 1.5em;
+}
+
+.bistro-card-header {
+  font-size: 1.71em;
+}
+
+.bistro-card-decsription {
+  font-size: 0.79em;
+  max-width: 18em;
+}
+
+.bistro-card-button {
+  padding: 0.5em 1.5em;
+  font-size: 0.86em;
+  font-weight: $font-weight-bold;
+  border: none;
+  cursor: pointer;
+}
+
+.bistro-card-button:hover {
+  color: $cream;
+  background-color: $ember;
+}
+
+.bistro-card-button:focus {
+  color: $cream;
+  background-color: $wood-dark;
+}
+
+.bistro-card-button:active {
+  color: $ember;
+  background-color: $wood-dark;
+}
+
+.bistro-card-image {
+  width: 13em;
+  border-radius: $font-size-base;
+}
+
+@include tablet {
+  .bistro-section {
+    font-size: $font-size-large;
+  }
+}
+
+@include desktop {
+  .bistro-section {
+    font-size: 2rem;
+  }
+}
