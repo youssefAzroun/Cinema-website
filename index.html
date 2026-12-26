@@ -13,14 +13,24 @@
   </head>
   <body>
     <header class="site-header">
-      <nav class="header-tools" aria-label="Snabbmeny">
-        <button class="icon-button" type="button" aria-label="Sök">
+      <nav class="header-tools" aria-label="Snabbmeny" data-i18n-aria="header.toolsLabel">
+        <button
+          class="icon-button"
+          type="button"
+          aria-label="Sök"
+          data-i18n-aria="header.searchLabel"
+        >
           <svg viewBox="0 0 48 48" aria-hidden="true">
             <circle cx="20" cy="20" r="13"></circle>
             <path d="m30 30 12 12"></path>
           </svg>
         </button>
-        <button class="icon-button menu-button" type="button" aria-label="Öppna meny">
+        <button
+          class="icon-button menu-button"
+          type="button"
+          aria-label="Öppna meny"
+          data-i18n-aria="header.menuLabel"
+        >
           <svg viewBox="0 0 48 48" aria-hidden="true">
             <path d="M5 10h38M5 24h38M5 38h38"></path>
           </svg>
@@ -28,21 +38,29 @@
       </nav>
 
       <div class="header-content">
-        <p class="brand-kicker">BIOGRAF</p>
-        <h1>KEBNEKAISE</h1>
+        <p class="brand-kicker" data-i18n="header.brandKicker">BIOGRAF</p>
+        <h1 data-i18n="header.title">KEBNEKAISE</h1>
 
-        <nav class="header-actions" aria-label="Biljetter och filmer">
-          <button class="header-link" type="button">Boka biljetter</button>
-          <button class="header-link" type="button">Visa alla filmer</button>
+        <nav
+          class="header-actions"
+          aria-label="Biljetter och filmer"
+          data-i18n-aria="header.actionsLabel"
+        >
+          <button class="header-link" type="button" data-i18n="header.bookTickets">
+            Boka biljetter
+          </button>
+          <button class="header-link" type="button" data-i18n="header.showAllFilms">
+            Visa alla filmer
+          </button>
         </nav>
 
-        <p class="header-description">
+        <p class="header-description" data-i18n="header.description">
           Välkommen till Biograf Kebnekaise. Här hittar du aktuella filmer, evenemang och allt du
           behöver för nästa biobesök.
         </p>
       </div>
 
-      <nav class="language-switcher" aria-label="Välj språk">
+      <nav class="language-switcher" aria-label="Välj språk" data-i18n-aria="header.languageLabel">
         <a href="#svenska" lang="sv" aria-current="page">SV</a>
         <span aria-hidden="true">/</span>
         <a href="#english" lang="en">EN</a>
@@ -51,37 +69,39 @@
       </nav>
     </header>
 
-    <nav class="main-nav" aria-label="Huvudmeny">
+    <nav class="main-nav" aria-label="Huvudmeny" data-i18n-aria="nav.label">
       <ul>
-        <li><a href="#startsida" aria-current="page">Startsida</a></li>
-        <li><a href="#filmer">Filmer</a></li>
-        <li><a href="#utebio">Utebio</a></li>
-        <li><a href="#events">Events</a></li>
-        <li><a href="#bistro">Bistro</a></li>
-        <li><a href="#om-oss">Om oss</a></li>
-        <li><a href="#kontakt">Kontakt</a></li>
+        <li><a href="#startsida" aria-current="page" data-i18n="nav.home">Startsida</a></li>
+        <li><a href="#filmer" data-i18n="nav.films">Filmer</a></li>
+        <li><a href="#utebio" data-i18n="nav.outdoor">Utebio</a></li>
+        <li><a href="#events" data-i18n="nav.events">Events</a></li>
+        <li><a href="#bistro" data-i18n="nav.bistro">Bistro</a></li>
+        <li><a href="#om-oss" data-i18n="nav.about">Om oss</a></li>
+        <li><a href="#kontakt" data-i18n="nav.contact">Kontakt</a></li>
       </ul>
     </nav>
 
     <main></main>
 
     <footer class="footer">
-      <nav class="footer-nav" aria-label="Sidfotsmeny">
-        <p class="footer-titles">Navigation</p>
+      <nav class="footer-nav" aria-label="Sidfotsmeny" data-i18n-aria="footer.navLabel">
+        <p class="footer-titles" data-i18n="footer.navHeading">Navigation</p>
         <ul>
-          <li><a href="#filmer">Filmer</a></li>
-          <li><a href="#biljetter">Biljetter</a></li>
-          <li><a href="#bistro">Bistro</a></li>
-          <li><a href="#events">Evenemang</a></li>
-          <li><a href="#utebio">Utomhusbiograf</a></li>
+          <li><a href="#filmer" data-i18n="footer.films">Filmer</a></li>
+          <li><a href="#biljetter" data-i18n="footer.tickets">Biljetter</a></li>
+          <li><a href="#bistro" data-i18n="footer.bistro">Bistro</a></li>
+          <li><a href="#events" data-i18n="footer.events">Evenemang</a></li>
+          <li><a href="#utebio" data-i18n="footer.outdoor">Utomhusbiograf</a></li>
 
-          <li class="footer-contact"><a href="#kontakt">Kontakta oss</a></li>
-          <li><a href="#om-oss">Om oss</a></li>
+          <li class="footer-contact">
+            <a href="#kontakt" data-i18n="footer.contact">Kontakta oss</a>
+          </li>
+          <li><a href="#om-oss" data-i18n="footer.about">Om oss</a></li>
         </ul>
       </nav>
 
-      <nav class="footer-socials" aria-label="Sociala medier">
-        <p class="footer-titles">Sociala medier</p>
+      <nav class="footer-socials" aria-label="Sociala medier" data-i18n-aria="footer.socialLabel">
+        <p class="footer-titles" data-i18n="footer.socialHeading">Sociala medier</p>
         <ul>
           <li><a href="#facebook">Facebook</a></li>
           <li><a href="#instagram">Instagram</a></li>
@@ -89,7 +109,7 @@
       </nav>
 
       <div class="footer-address">
-        <p class="footer-titles">Besöksadress</p>
+        <p class="footer-titles" data-i18n="footer.addressHeading">Besöksadress</p>
         <address>Kebnekaise biograf AB <br />Kebnekaisevägen 1 <br />981 99 Kiruna</address>
       </div>
       <img alt="" class="footer-signpost" src="/assets/images/home/signpost.png" />
