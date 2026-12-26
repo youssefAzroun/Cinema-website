@@ -1,11 +1,7 @@
-const openLabel = 'Öppna meny';
-const closeLabel = 'Stäng meny';
-
 function setMenuOpen(menuButton, mainNav, isOpen) {
   mainNav.classList.toggle('is-open', isOpen);
   menuButton.classList.toggle('is-open', isOpen);
   menuButton.setAttribute('aria-expanded', String(isOpen));
-  menuButton.setAttribute('aria-label', isOpen ? closeLabel : openLabel);
   document.body.classList.toggle('menu-open', isOpen);
 }
 
