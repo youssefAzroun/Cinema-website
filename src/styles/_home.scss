@@ -17,7 +17,7 @@
 }
 
 .bistro-card-decsription {
-  font-size: 0.79em;
+  font-size: 0.7em;
   max-width: 18em;
 }
 
@@ -42,6 +42,10 @@
 .bistro-card-button:active {
   color: $ember;
   background-color: $wood-dark;
+}
+
+.bistro-card-image-container {
+  margin-right: $space-lg;
 }
 
 .bistro-card-image {
