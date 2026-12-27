@@ -15,7 +15,7 @@
     <header class="site-header">
       <nav class="header-tools" aria-label="Snabbmeny" data-i18n-aria="header.toolsLabel">
         <button
-          class="icon-button"
+          class="icon-button search-button"
           type="button"
           aria-label="Sök"
           data-i18n-aria="header.searchLabel"
@@ -30,9 +30,14 @@
           type="button"
           aria-label="Öppna meny"
           data-i18n-aria="header.menuLabel"
+          aria-expanded="false"
+          aria-controls="main-nav"
         >
-          <svg viewBox="0 0 48 48" aria-hidden="true">
+          <svg class="menu-icon-open" viewBox="0 0 48 48" aria-hidden="true">
             <path d="M5 10h38M5 24h38M5 38h38"></path>
+          </svg>
+          <svg class="menu-icon-close" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M12 12l24 24M36 12L12 36"></path>
           </svg>
         </button>
       </nav>
@@ -69,7 +74,7 @@
       </nav>
     </header>
 
-    <nav class="main-nav" aria-label="Huvudmeny" data-i18n-aria="nav.label">
+    <nav class="main-nav" id="main-nav" aria-label="Huvudmeny" data-i18n-aria="nav.label">
       <ul>
         <li><a href="#startsida" aria-current="page" data-i18n="nav.home">Startsida</a></li>
         <li><a href="#filmer" data-i18n="nav.films">Filmer</a></li>
