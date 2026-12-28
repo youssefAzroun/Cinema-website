@@ -1,6 +1,6 @@
 import '../styles/main.scss';
-import { loadTexts } from './i18n.js';
+import { initLanguageSwitcher } from './language-switcher.js';
 import { initMobileMenu } from './mobile-menu.js';
 
-loadTexts();
+initLanguageSwitcher();
 initMobileMenu();
