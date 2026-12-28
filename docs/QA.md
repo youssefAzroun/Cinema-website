@@ -70,8 +70,10 @@ Quality is the whole team's responsibility.
 
 ## Version history
 
-v1 | 15 Dec 2026 | First QA & DoD proposal by Ashkan, posted in Slack.
-v2–v3 | 16 Dec 2026 | PR flow agreed with Youssef and the team; accessibility and SEO rules added.
-v4 | 21 Dec 2026 | Self-test step, `npm run test`, naming rules and Lighthouse section added.
-v5 | 22 Dec 2026 | Merge rule from the 22 Dec stand-up: 2 approvals, anyone in the team can merge. Author added.
-v6 | 28 Dec 2026 | Decided at the 28 Dec meeting: QA came to his senses and agreed to not annoy people with every tiny little fault. Thus QA now tests after merge and Done instead of before, and gives feedback as PR comments instead of blocking. Bug cards become subtasks (no new cards in the sprint backlog mid-sprint).
+| Version | Date        | Change                                                                                                                                                                                                                                                                                                        |
+| ------- | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| v1      | 15 Dec 2026 | First QA & DoD proposal by Ashkan, posted in Slack.                                                                                                                                                                                                                                                           |
+| v2–v3   | 16 Dec 2026 | PR flow agreed with Youssef and the team; accessibility and SEO rules added.                                                                                                                                                                                                                                  |
+| v4      | 21 Dec 2026 | Self-test step, `npm run test`, naming rules and Lighthouse section added.                                                                                                                                                                                                                                    |
+| v5      | 22 Dec 2026 | Merge rule from the 22 Dec stand-up: 2 approvals, anyone in the team can merge. Author added.                                                                                                                                                                                                                 |
+| v6      | 28 Dec 2026 | Decided at the 28 Dec meeting: QA came to his senses and agreed to not annoy people with every tiny little fault. Thus QA now tests after merge and Done instead of before, and gives feedback as PR comments instead of blocking. Bug cards become subtasks (no new cards in the sprint backlog mid-sprint). |
