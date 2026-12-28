@@ -20,7 +20,7 @@ export default [
       'prefer-const': 'error',
       'no-unused-vars': 'error',
       'no-dupe-keys': 'error',
-      'no-console': 'error',
+      'no-console': ['error', { allow: ['error', 'warn'] }],
       camelcase: 'error',
       'id-denylist': ['error', 'arr', 'temp', 'x'],
     },
