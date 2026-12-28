@@ -1,0 +1,38 @@
+{
+  "header": {
+    "toolsLabel": "Quick menu",
+    "searchLabel": "Search",
+    "menuLabel": "Open menu",
+    "brandKicker": "CINEMA",
+    "title": "KEBNEKAISE",
+    "actionsLabel": "Tickets & films",
+    "bookTickets": "Book tickets",
+    "showAllFilms": "View all films",
+    "description": "Welcome to Cinema Kebnekaise. Explorer what's now showing at the cinema, upcoming events, and everything you need for your next visit.",
+    "languageLabel": "Language"
+  },
+  "nav": {
+    "label": "Main menu",
+    "home": "Home",
+    "films": "Films",
+    "outdoor": "Outdoor cinema",
+    "events": "Events",
+    "bistro": "Bistro",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "footer": {
+    "navLabel": "Footer navigation",
+    "navHeading": "Navigation",
+    "films": "Films",
+    "tickets": "Tickets",
+    "bistro": "Bistro",
+    "events": "Events",
+    "outdoor": "Outdoor cinema",
+    "contact": "Contact",
+    "about": "About",
+    "socialHeading": "Follow us",
+    "addressHeading": "Address",
+    "socialLabel": "Social media"
+  }
+}
