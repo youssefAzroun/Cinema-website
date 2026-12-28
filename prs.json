@@ -1,0 +1,170 @@
+﻿[
+  {
+    "author": { "id": "U_kgDOErXZSw", "is_bot": false, "login": "youssefAzroun", "name": "" },
+    "number": 27,
+    "reviews": [
+      {
+        "id": "PRR_kwDOWUuo1M8AAAABhMqhBQ",
+        "author": { "login": "Ashkan-B-77" },
+        "authorAssociation": "COLLABORATOR",
+        "body": "Great job Youssef! ≡ƒÿÄ\n\nBuild works, all paths get the /Cinema-website/ base while dev still uses /\nApproved ≡ƒÿè\n\nMinor: there's no Jira ID in the commit. Could maybe add it as a sub-task under SCRUM-45 (repo config PBI)? \n\n",
+        "submittedAt": "2026-12-27T17:49:53Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [{ "content": "THUMBS_UP", "users": { "totalCount": 1 } }],
+        "state": "APPROVED",
+        "commit": { "oid": "49e3bba6c49d7cdfdb7bf8790897dd6e2bb7143c" }
+      }
+    ],
+    "state": "OPEN",
+    "title": "Set up GitHub Pages deploy from main"
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjIzMDkxODkz",
+      "is_bot": false,
+      "login": "Ashkan-B-77",
+      "name": "Ashkan"
+    },
+    "number": 26,
+    "reviews": [
+      {
+        "id": "PRR_kwDOWUuo1M8AAAABhLLnHg",
+        "author": { "login": "youssefAzroun" },
+        "authorAssociation": "OWNER",
+        "body": "I checked this locally at 320, 375, 768 and 1280.\nThe bug is real on main: the footer signpost makes the page wider than the phone screen, and the menu X ends up off-screen. With this PR, there is no horizontal overflow on mobile, and the X stays visible. lint:check, format:check, test and build all pass.",
+        "submittedAt": "2026-12-27T12:34:42Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [{ "content": "HEART", "users": { "totalCount": 1 } }],
+        "state": "APPROVED",
+        "commit": { "oid": "b216e559dc1fe1977f337ba661d314ee98bab598" }
+      }
+    ],
+    "state": "OPEN",
+    "title": "SCRUM-81 bug sub-task: Fixed horizontal scroll for mobile"
+  },
+  {
+    "author": {
+      "id": "U_kgDOCsds0w",
+      "is_bot": false,
+      "login": "Viktor-123321",
+      "name": "Viktor Ekstr├╢m"
+    },
+    "number": 25,
+    "reviews": [],
+    "state": "OPEN",
+    "title": "SCRUM-56/bistro section"
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjIzMDkxODkz",
+      "is_bot": false,
+      "login": "Ashkan-B-77",
+      "name": "Ashkan"
+    },
+    "number": 24,
+    "reviews": [],
+    "state": "OPEN",
+    "title": "SCRUM-38: Site texts in JSON (header, nav, footer)"
+  },
+  {
+    "author": { "id": "MDQ6VXNlcjYxMjAwMTI0", "is_bot": false, "login": "Xutik", "name": "Xutik" },
+    "number": 23,
+    "reviews": [
+      {
+        "id": "PRR_kwDOWUuo1M8AAAABhFY-_g",
+        "author": { "login": "Viktor-123321" },
+        "authorAssociation": "COLLABORATOR",
+        "body": "404 component works and looks great. Good job. I have added some small changes below, feel free to write back if you dont agree with any of them. I ran \"npm run format:check\" and got a few warnings:\n\n<img width=\"548\" height=\"89\" alt=\"Sk├ñrmbild 2026-12-26 154951\" src=\"https://github.com/user-attachments/assets/162187e4-c368-46ae-bb42-5ff8f64dfcc3\" />",
+        "submittedAt": "2026-12-26T15:13:12Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "CHANGES_REQUESTED",
+        "commit": { "oid": "140628878bbf3369d5d2b5e8c3342c7ee26faf30" }
+      }
+    ],
+    "state": "OPEN",
+    "title": "SCRUM-75. Simple 404 not found page as component is created"
+  },
+  {
+    "author": { "id": "MDQ6VXNlcjYxMjAwMTI0", "is_bot": false, "login": "Xutik", "name": "Xutik" },
+    "number": 19,
+    "reviews": [
+      {
+        "id": "PRR_kwDOWUuo1M8AAAABggVYfQ",
+        "author": { "login": "junicookie" },
+        "authorAssociation": "COLLABORATOR",
+        "body": "Suggestions to the json file: \n- age restriction ≡ƒö₧\n- hour/min format (for example 1h 20min)\n- food/bar options? (I know we haven't discussed that yet. But it could also be a simple yes/no or both option for example?)\n\nQuestion about images:\nIs it okay that the images are in different sizes? In a detailed view it might be fine. But if the images are really high or wide in smaller preview settings like \"visas nu\" for example?\n\nAlso, are there any upcoming movies that we can add to the json? ≡ƒÿè\n\nOtherwise I **LOVE** the film library. So many good options. And great details about actors, screenings, languages and so on. \n\n",
+        "submittedAt": "2026-12-23T09:12:59Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "COMMENTED",
+        "commit": { "oid": "90a66c11f34079c466942c9eab6375d19100ead1" }
+      },
+      {
+        "id": "PRR_kwDOWUuo1M8AAAABhDhuIQ",
+        "author": { "login": "luddekallin" },
+        "authorAssociation": "COLLABORATOR",
+        "body": "Looks good! Really good job on the database, there are a nice variety of movies and screening dates! ",
+        "submittedAt": "2026-12-26T07:59:27Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [{ "content": "HEART", "users": { "totalCount": 1 } }],
+        "state": "APPROVED",
+        "commit": { "oid": "8ba349ae01bee9203945f2fe4704a23280b08e0f" }
+      },
+      {
+        "id": "PRR_kwDOWUuo1M8AAAABhKQxfg",
+        "author": { "login": "Thornedleaf" },
+        "authorAssociation": "COLLABORATOR",
+        "body": "Looks good! ",
+        "submittedAt": "2026-12-27T09:06:35Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "COMMENTED",
+        "commit": { "oid": "8ba349ae01bee9203945f2fe4704a23280b08e0f" }
+      }
+    ],
+    "state": "OPEN",
+    "title": "SCRUM-23 JSON db for movies and screenings"
+  },
+  {
+    "author": { "id": "MDQ6VXNlcjYxMjAwMTI0", "is_bot": false, "login": "Xutik", "name": "Xutik" },
+    "number": 18,
+    "reviews": [
+      {
+        "id": "PRR_kwDOWUuo1M8AAAABgf95tw",
+        "author": { "login": "luddekallin" },
+        "authorAssociation": "COLLABORATOR",
+        "body": "The favicon don't seem to work for me. I've tried running it in both firefox and chrome but it doesn't show up in either.\r\n\r\nI'm not sure what the problem could be tho ≡ƒñö \r\n\r\nThe pathing to the icon images might be wrong?",
+        "submittedAt": "2026-12-23T08:44:57Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [{ "content": "THUMBS_UP", "users": { "totalCount": 1 } }],
+        "state": "COMMENTED",
+        "commit": { "oid": "f0b78ab7c3a48986bbad42775ab9a4bb9e306875" }
+      },
+      {
+        "id": "PRR_kwDOWUuo1M8AAAABghdHAg",
+        "author": { "login": "Ashkan-B-77" },
+        "authorAssociation": "COLLABORATOR",
+        "body": "As Ludwig pointed out: the favicon images have the wrong filenames. The images In the favicon folder have a (1) after their names, so they don't match the filenames on index.html. \r\n\r\nGood work though on the images themselves, nice and small ≡ƒÿè",
+        "submittedAt": "2026-12-23T10:35:21Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [{ "content": "THUMBS_UP", "users": { "totalCount": 1 } }],
+        "state": "CHANGES_REQUESTED",
+        "commit": { "oid": "f0b78ab7c3a48986bbad42775ab9a4bb9e306875" }
+      },
+      {
+        "id": "PRR_kwDOWUuo1M8AAAABhDf-wQ",
+        "author": { "login": "luddekallin" },
+        "authorAssociation": "COLLABORATOR",
+        "body": "Nice work! It works for me now too! ≡ƒæì ≡ƒöÑ ",
+        "submittedAt": "2026-12-26T07:51:51Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": { "oid": "a394c23645c7e3425350e729932e901789e0faa5" }
+      }
+    ],
+    "state": "OPEN",
+    "title": "SCRUM-77: favicon created"
+  }
+]
