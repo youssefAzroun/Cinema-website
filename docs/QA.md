@@ -9,7 +9,6 @@ Questions or changes to this document: ask the author first please.
 
 A card is done when:
 
-- A card can really only be done if people stop assigning QA (Ashkan) as a reviewer, otherwise he'll just block every PR from merging (as he has so far).
 - The acceptance criteria are met.
 - The PR has been reviewed and approved by at least 2 team members.
 - `npm run lint:check` and `npm run format:check` pass.
@@ -28,12 +27,11 @@ A card is done when:
 
 ## QA testing
 
-QA (Ashkan) does not block PRs and starts behaving himself. During review, QA gives feedback as a comment in the PR, and the developer decides what to change.
+QA does not block PRs. During review, QA gives feedback as a comment in the PR, and the developer decides what to change.
 
 1. QA tests cards after they are merged and in "Done" in Jira, on GitHub Pages.
 2. QA tests against the acceptance criteria, the DoD and the checklist below.
 3. If QA finds bugs, QA creates a bug card as a subtask under that task.
-4. If you find the QA to be annoying just yell at him, he'll stop being annoying right away.
 
 ## Naming
 
@@ -70,10 +68,10 @@ Quality is the whole team's responsibility.
 
 ## Version history
 
-| Version | Date        | Change                                                                                                                                                                                                                                                                                                        |
-| ------- | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| v1      | 15 Dec 2026 | First QA & DoD proposal by Ashkan, posted in Slack.                                                                                                                                                                                                                                                           |
-| v2–v3   | 16 Dec 2026 | PR flow agreed with Youssef and the team; accessibility and SEO rules added.                                                                                                                                                                                                                                  |
-| v4      | 21 Dec 2026 | Self-test step, `npm run test`, naming rules and Lighthouse section added.                                                                                                                                                                                                                                    |
-| v5      | 22 Dec 2026 | Merge rule from the 22 Dec stand-up: 2 approvals, anyone in the team can merge. Author added.                                                                                                                                                                                                                 |
-| v6      | 28 Dec 2026 | Decided at the 28 Dec meeting: QA came to his senses and agreed to not annoy people with every tiny little fault. Thus QA now tests after merge and Done instead of before, and gives feedback as PR comments instead of blocking. Bug cards become subtasks (no new cards in the sprint backlog mid-sprint). |
+| Version | Date        | Change                                                                                                                                                                                                            |
+| ------- | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| v1      | 15 Dec 2026 | First QA & DoD proposal by Ashkan, posted in Slack.                                                                                                                                                               |
+| v2–v3   | 16 Dec 2026 | PR flow agreed with Youssef and the team; accessibility and SEO rules added.                                                                                                                                      |
+| v4      | 21 Dec 2026 | Self-test step, `npm run test`, naming rules and Lighthouse section added.                                                                                                                                        |
+| v5      | 22 Dec 2026 | Merge rule from the 22 Dec stand-up: 2 approvals, anyone in the team can merge. Author added.                                                                                                                     |
+| v6      | 28 Dec 2026 | Decided at the 28 Dec meeting: QA tests after merge and Done instead of before, and gives feedback as PR comments instead of blocking. Bug cards become subtasks (no new cards in the sprint backlog mid-sprint). |
