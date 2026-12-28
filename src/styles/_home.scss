@@ -1,5 +1,75 @@
 @use 'variables' as *;
 
+
+.now-showing-section {
+  margin: 32px;
+  width: 95%;
+  background-color: $color-bg-light;
+
+}
+
+.now-showing {
+  @include flex-center;
+  flex-direction: column;
+  gap: 1.5em;
+}
+
+.now-showing-title {
+  color: $forest-dark;
+  font-family: $title-font;
+  font-size: $font-size-title;
+}
+
+.date-preview {
+  gap:$space-sm;
+  display: flex;
+  flex-direction: row;
+}
+
+.date-preview p {
+  font-size: $font-size-large;
+  margin: 5px;
+}
+
+.date-preview button {
+  color: $forest-dark;
+  background-color: $cream;
+  font-size: $font-size-large;
+  font-family: $title-font;
+  border: none;
+  border-radius: $space-lg;
+}
+
+.date-preview button:hover {
+  color: $ember;
+}
+
+.date-preview button:focus {
+  color: $forest-dark;
+  background-color: $sage;
+  padding: $space-sm $space-md;
+}
+
+.date-preview button:active {
+  color: $cream;
+  background-color: $sage;
+}
+
+.now-showing-signpost {
+  bottom: -31.7px;
+  width: 15em;
+  position: relative;
+}
+
+.show-all-button {
+  border: 2px solid $forest-dark;
+  padding: $space-sm $space-lg;
+  background: transparent;
+  color: $forest-dark;
+  font-size: $font-size-base;
+  font-weight: $font-weight-bold;
+}
+
 .bistro-section {
   margin: $space-lg;
   width: 95%;
