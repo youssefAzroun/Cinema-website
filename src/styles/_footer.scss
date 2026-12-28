@@ -1,6 +1,8 @@
 @use 'variables' as *;
 
 .footer {
+  position: relative;
+  overflow: hidden;
   display: grid;
   grid-template-columns: 40% 40% auto;
   background-color: $moss;
