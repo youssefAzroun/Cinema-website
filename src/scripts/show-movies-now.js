@@ -9,6 +9,19 @@ function formatDuration(minutes) {
   return `${hours}h ${remainingMinutes}m`;
 }
 
+function addScreenings(movies, screenings) {
+  for (const movie of movies) {
+    movie.screenings = [];
+
+    for (const screening of screenings) {
+      if (screening.movie_id === movie.id) {
+        movie.screenings.push(screening);
+      }
+    }
+  }
+  return movies;
+}
+
 export async function showMoviesNow () {
   const container = document.getElementById('movie-card-container');
   
@@ -27,11 +40,9 @@ export async function showMoviesNow () {
       screeningResponse.json()
     ]);
 
-    container.innerHTML = movieData.movies.map(movie => {
-      const screening = screeningData.screenings.find(
-        item => item.movie_id === movie.id
-      );
-
+     const joined = addScreenings(movieData.movies, screeningData.screenings);
+    
+     container.innerHTML = movieData.movies.map(movie => {
       return `
         <article class="movie-card">
           <img class="movie-card-image" src="${movie.poster_url}">
@@ -40,11 +51,12 @@ export async function showMoviesNow () {
             <span class="movie-card-title-duration">${formatDuration(movie.duration_minutes)}</span>
           </h3>
           <p class="movie-card-description">${movie.description}</p>
-          <p class="movie-card-time-slot">${/* placeholder weekday and 27/12 until you add real weekday and date with date filter */ screening.weekdays[0]} 27/12, kl ${screening.start_time}</p>
+          <p class="movie-card-time-slot"></p>
           <button class="movie-card-button" type="button">Boka Biljetter</button>
         </article>
       `;
     }).join('');
+    return joined;
   } catch (error) {
     console.error(error);
   }
