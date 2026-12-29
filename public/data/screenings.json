@@ -1,22 +1,896 @@
 {
   "locations": [
-    { "id": 1, "name": "Biograf", "type": "indoor" },
-    { "id": 2, "name": "Utebio", "type": "outdoor" }
+    {
+      "id": 1,
+      "name": "Biograf",
+      "type": "indoor"
+    },
+    {
+      "id": 2,
+      "name": "Utebio",
+      "type": "outdoor"
+    }
   ],
   "screenings": [
     {
       "id": 1,
       "movie_id": 1,
       "location_id": 1,
-      "weekdays": ["monday", "wednesday", "friday"],
-      "start_time": "19:00",
+      "weekdays": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "start_time": "17:00",
       "duration_minutes": 98,
       "audio_language": "sv",
-      "subtitle_languages": ["en"],
+      "subtitle_languages": [
+        "en"
+      ],
       "price": 130,
       "currency": "SEK",
       "valid_from": "2026-12-28",
-      "valid_to": "2027-01-03"
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 2,
+      "movie_id": 2,
+      "location_id": 1,
+      "weekdays": [
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "start_time": "18:00",
+      "duration_minutes": 91,
+      "audio_language": "no",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2026-12-28",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 3,
+      "movie_id": 3,
+      "location_id": 1,
+      "weekdays": [
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday"
+      ],
+      "start_time": "19:00",
+      "duration_minutes": 91,
+      "audio_language": "fr",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2026-12-28",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 4,
+      "movie_id": 4,
+      "location_id": 1,
+      "weekdays": [
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday",
+        "monday"
+      ],
+      "start_time": "20:00",
+      "duration_minutes": 98,
+      "audio_language": "ja",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2026-12-28",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 5,
+      "movie_id": 5,
+      "location_id": 1,
+      "weekdays": [
+        "friday",
+        "saturday",
+        "sunday",
+        "monday",
+        "tuesday"
+      ],
+      "start_time": "21:00",
+      "duration_minutes": 128,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2026-12-28",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 6,
+      "movie_id": 6,
+      "location_id": 1,
+      "weekdays": [
+        "saturday",
+        "sunday",
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "start_time": "17:00",
+      "duration_minutes": 99,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2026-12-28",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 7,
+      "movie_id": 7,
+      "location_id": 1,
+      "weekdays": [
+        "sunday",
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "start_time": "18:00",
+      "duration_minutes": 121,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2026-12-28",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 8,
+      "movie_id": 8,
+      "location_id": 1,
+      "weekdays": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "start_time": "19:00",
+      "duration_minutes": 93,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2026-12-28",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 9,
+      "movie_id": 9,
+      "location_id": 1,
+      "weekdays": [
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "start_time": "20:00",
+      "duration_minutes": 90,
+      "audio_language": "no",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2026-12-28",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 10,
+      "movie_id": 10,
+      "location_id": 1,
+      "weekdays": [
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday"
+      ],
+      "start_time": "21:00",
+      "duration_minutes": 114,
+      "audio_language": "ja",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2026-12-28",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 11,
+      "movie_id": 11,
+      "location_id": 1,
+      "weekdays": [
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday",
+        "monday"
+      ],
+      "start_time": "17:00",
+      "duration_minutes": 108,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2026-12-28",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 12,
+      "movie_id": 12,
+      "location_id": 1,
+      "weekdays": [
+        "friday",
+        "saturday",
+        "sunday",
+        "monday",
+        "tuesday"
+      ],
+      "start_time": "18:00",
+      "duration_minutes": 86,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2026-12-28",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 13,
+      "movie_id": 13,
+      "location_id": 1,
+      "weekdays": [
+        "saturday",
+        "sunday",
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "start_time": "19:00",
+      "duration_minutes": 105,
+      "audio_language": "sv",
+      "subtitle_languages": [
+        "en"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2026-12-28",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 14,
+      "movie_id": 14,
+      "location_id": 1,
+      "weekdays": [
+        "sunday",
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "start_time": "20:00",
+      "duration_minutes": 110,
+      "audio_language": "sv",
+      "subtitle_languages": [
+        "en"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2026-12-28",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 15,
+      "movie_id": 15,
+      "location_id": 1,
+      "weekdays": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "start_time": "21:00",
+      "duration_minutes": 113,
+      "audio_language": "sv",
+      "subtitle_languages": [
+        "en"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2026-12-28",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 16,
+      "movie_id": 16,
+      "location_id": 1,
+      "weekdays": [
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "start_time": "17:00",
+      "duration_minutes": 110,
+      "audio_language": "sv",
+      "subtitle_languages": [
+        "en"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2026-12-28",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 17,
+      "movie_id": 17,
+      "location_id": 1,
+      "weekdays": [
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday"
+      ],
+      "start_time": "18:00",
+      "duration_minutes": 80,
+      "audio_language": "fr",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2026-12-28",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 18,
+      "movie_id": 18,
+      "location_id": 1,
+      "weekdays": [
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday",
+        "monday"
+      ],
+      "start_time": "19:00",
+      "duration_minutes": 103,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-02-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 19,
+      "movie_id": 19,
+      "location_id": 1,
+      "weekdays": [
+        "friday",
+        "saturday",
+        "sunday",
+        "monday",
+        "tuesday"
+      ],
+      "start_time": "20:00",
+      "duration_minutes": 99,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-02-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 20,
+      "movie_id": 20,
+      "location_id": 1,
+      "weekdays": [
+        "saturday",
+        "sunday",
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "start_time": "21:00",
+      "duration_minutes": 60,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-02-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 21,
+      "movie_id": 1,
+      "location_id": 2,
+      "weekdays": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "start_time": "17:00",
+      "duration_minutes": 98,
+      "audio_language": "sv",
+      "subtitle_languages": [
+        "en"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 22,
+      "movie_id": 2,
+      "location_id": 2,
+      "weekdays": [
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "start_time": "18:00",
+      "duration_minutes": 91,
+      "audio_language": "no",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 23,
+      "movie_id": 3,
+      "location_id": 2,
+      "weekdays": [
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday"
+      ],
+      "start_time": "19:00",
+      "duration_minutes": 91,
+      "audio_language": "fr",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 24,
+      "movie_id": 4,
+      "location_id": 2,
+      "weekdays": [
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday",
+        "monday"
+      ],
+      "start_time": "20:00",
+      "duration_minutes": 98,
+      "audio_language": "ja",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 25,
+      "movie_id": 5,
+      "location_id": 2,
+      "weekdays": [
+        "friday",
+        "saturday",
+        "sunday",
+        "monday",
+        "tuesday"
+      ],
+      "start_time": "21:00",
+      "duration_minutes": 128,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 26,
+      "movie_id": 6,
+      "location_id": 2,
+      "weekdays": [
+        "saturday",
+        "sunday",
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "start_time": "17:00",
+      "duration_minutes": 99,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 27,
+      "movie_id": 7,
+      "location_id": 2,
+      "weekdays": [
+        "sunday",
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "start_time": "18:00",
+      "duration_minutes": 121,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 28,
+      "movie_id": 8,
+      "location_id": 2,
+      "weekdays": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "start_time": "19:00",
+      "duration_minutes": 93,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 29,
+      "movie_id": 9,
+      "location_id": 2,
+      "weekdays": [
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "start_time": "20:00",
+      "duration_minutes": 90,
+      "audio_language": "no",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 30,
+      "movie_id": 10,
+      "location_id": 2,
+      "weekdays": [
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday"
+      ],
+      "start_time": "21:00",
+      "duration_minutes": 114,
+      "audio_language": "ja",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 31,
+      "movie_id": 11,
+      "location_id": 2,
+      "weekdays": [
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday",
+        "monday"
+      ],
+      "start_time": "17:00",
+      "duration_minutes": 108,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 32,
+      "movie_id": 12,
+      "location_id": 2,
+      "weekdays": [
+        "friday",
+        "saturday",
+        "sunday",
+        "monday",
+        "tuesday"
+      ],
+      "start_time": "18:00",
+      "duration_minutes": 86,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 33,
+      "movie_id": 13,
+      "location_id": 2,
+      "weekdays": [
+        "saturday",
+        "sunday",
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "start_time": "19:00",
+      "duration_minutes": 105,
+      "audio_language": "sv",
+      "subtitle_languages": [
+        "en"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 34,
+      "movie_id": 14,
+      "location_id": 2,
+      "weekdays": [
+        "sunday",
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "start_time": "20:00",
+      "duration_minutes": 110,
+      "audio_language": "sv",
+      "subtitle_languages": [
+        "en"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 35,
+      "movie_id": 15,
+      "location_id": 2,
+      "weekdays": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "start_time": "21:00",
+      "duration_minutes": 113,
+      "audio_language": "sv",
+      "subtitle_languages": [
+        "en"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 36,
+      "movie_id": 16,
+      "location_id": 2,
+      "weekdays": [
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "start_time": "17:00",
+      "duration_minutes": 110,
+      "audio_language": "sv",
+      "subtitle_languages": [
+        "en"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 37,
+      "movie_id": 17,
+      "location_id": 2,
+      "weekdays": [
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday"
+      ],
+      "start_time": "18:00",
+      "duration_minutes": 80,
+      "audio_language": "fr",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 38,
+      "movie_id": 18,
+      "location_id": 2,
+      "weekdays": [
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday",
+        "monday"
+      ],
+      "start_time": "19:00",
+      "duration_minutes": 103,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 39,
+      "movie_id": 19,
+      "location_id": 2,
+      "weekdays": [
+        "friday",
+        "saturday",
+        "sunday",
+        "monday",
+        "tuesday"
+      ],
+      "start_time": "20:00",
+      "duration_minutes": 99,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
+    },
+    {
+      "id": 40,
+      "movie_id": 20,
+      "location_id": 2,
+      "weekdays": [
+        "saturday",
+        "sunday",
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "start_time": "21:00",
+      "duration_minutes": 60,
+      "audio_language": "en",
+      "subtitle_languages": [
+        "sv"
+      ],
+      "price": 130,
+      "currency": "SEK",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-09-30"
     }
   ]
 }

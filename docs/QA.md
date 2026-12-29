@@ -1,7 +1,7 @@
 # QA and Definition of Done
 
 **Author:** Ashkan (QA & Definition of Done)
-**Version:** v5 – 22 Dec 2026
+**Version:** v6 – 28 Dec 2026
 
 Questions or changes to this document: ask the author first please.
 
@@ -16,7 +16,6 @@ A card is done when:
 - There are no errors in the console.
 - It works on mobile, tablet and desktop.
 - It is merged and works on GitHub Pages.
-- It has been tested by QA (Ashkan) on GitHub Pages.
 
 ## PR workflow
 
@@ -24,9 +23,15 @@ A card is done when:
 2. The developer creates a PR with the Jira ID in the title, makes sure the branch is up to date with `main` with no conflicts, and moves the card to "In Review".
 3. At least 2 team members review and approve the PR. Everyone aiming for VG also reviews at least 4 PRs.
 4. When the PR has 2 approvals, anyone in the team can merge it.
-5. QA tests it on GitHub Pages against the acceptance criteria and the DoD.
-6. If QA finds bugs, QA creates a bug card in Jira and the card goes back to "In Progress".
-7. When the DoD is met, QA moves the card to "Done".
+5. After the merge, the developer checks that the DoD is met and moves the card to "Done".
+
+## QA testing
+
+QA does not block PRs. During review, QA gives feedback as a comment in the PR, and the developer decides what to change.
+
+1. QA tests cards after they are merged and in "Done" in Jira, on GitHub Pages.
+2. QA tests against the acceptance criteria, the DoD and the checklist below.
+3. If QA finds bugs, QA creates a bug card as a subtask under that task.
 
 ## Naming
 
@@ -39,7 +44,7 @@ A card is done when:
 - That it looks like the design in Figma.
 - Mobile first: 375 px, 768 px and 1280 px (same as the breakpoints in `_variables.scss`).
 - That images have alt text and you can navigate using the Tab key.
-- That movie data and showtimes are loaded from JSON, and that header, navigation and footer texts have `data-i18n` keys.
+- That movie data and showtimes are loaded from JSON. And that header, navigation and footer texts have `data-i18n` keys (responsibility of the QA to add the data-i18n keys).
 
 ## Accessibility and SEO
 
@@ -56,16 +61,17 @@ Contrast, accessibility and SEO are tested with Lighthouse (Chrome DevTools) on 
 
 ## Bugs
 
-- Found during review: a comment in the PR.
-- After merge: a Jira bug card describing what happened, where, and how to reproduce it.
+- Found during review: a feedback comment in the PR.
+- After merge: a bug subtask in the task in question, describing what happened, where, and how to reproduce it, with a screenshot.
 
 Quality is the whole team's responsibility.
 
 ## Version history
 
-| Version | Date        | Change                                                                                        |
-| ------- | ----------- | --------------------------------------------------------------------------------------------- |
-| v1      | 15 Dec 2026 | First QA & DoD proposal by Ashkan, posted in Slack.                                           |
-| v2–v3   | 16 Dec 2026 | PR flow agreed with Youssef and the team; accessibility and SEO rules added.                  |
-| v4      | 21 Dec 2026 | Self-test step, `npm run test`, naming rules and Lighthouse section added.                    |
-| v5      | 22 Dec 2026 | Merge rule from the 22 Dec stand-up: 2 approvals, anyone in the team can merge. Author added. |
+| Version | Date        | Change                                                                                                                                                                                                            |
+| ------- | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| v1      | 15 Dec 2026 | First QA & DoD proposal by Ashkan, posted in Slack.                                                                                                                                                               |
+| v2–v3   | 16 Dec 2026 | PR flow agreed with Youssef and the team; accessibility and SEO rules added.                                                                                                                                      |
+| v4      | 21 Dec 2026 | Self-test step, `npm run test`, naming rules and Lighthouse section added.                                                                                                                                        |
+| v5      | 22 Dec 2026 | Merge rule from the 22 Dec stand-up: 2 approvals, anyone in the team can merge. Author added.                                                                                                                     |
+| v6      | 28 Dec 2026 | Decided at the 28 Dec meeting: QA tests after merge and Done instead of before, and gives feedback as PR comments instead of blocking. Bug cards become subtasks (no new cards in the sprint backlog mid-sprint). |
