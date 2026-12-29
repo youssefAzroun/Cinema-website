@@ -96,7 +96,7 @@
       <section class="now-showing-section" aria-labelledby="now-showing-title">
         <article class="now-showing">
         <h2 class="now-showing-title">Visas nu</h2>
-         <ul class="now-showing-date">
+         <div class="now-showing-date">
             <button class="now-showing-first-date" aria-pressed="true">
               <time datetime="2026-12-15">Tis 15 Dec</time>
             </button> 
@@ -108,20 +108,15 @@
             <button class="now-showing-third-date" aria-pressed="false">
               <time datetime="2026-12-17">Tor 17 Dec</time>
             </button>
-          </ul>
-          <div class="now-showing-cards">
-          <!-- Here is where the cards from the selected date will be generated.   -->
           </div>
+            <section class="movies-section">
+              <div id="movie-card-container"></div>
+            </section>
           <div class="now-showing-bottom">
             <img class="now-showing-signpost" src="/assets/images/home/signpost.png" alt="">
             <button class="now-showing-all-button">Visa alla filmer</button>
           </div>  
       </article>
-      </section>
-
-      <section class="movies-section">
-        <h1>Visas nu</h1>
-        <div id="movie-card-container"></div>
       </section>
     
       <section class="all-home-sections bistro-section" aria-labelledby="bistro-heading">
