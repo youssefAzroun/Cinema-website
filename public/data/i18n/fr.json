@@ -1,0 +1,38 @@
+{
+  "header": {
+    "toolsLabel": "Menu rapide",
+    "searchLabel": "Rechercher",
+    "menuLabel": "Ouvrir le menu",
+    "brandKicker": "CINÉMA",
+    "title": "KEBNEKAISE",
+    "actionsLabel": "Billets et films",
+    "bookTickets": "Réserver des billets",
+    "showAllFilms": "Voir tous les films",
+    "description": "Bienvenue au Cinéma Kebnekaise. Découvrez les films à l'affiche, les événements, et tout ce dont vous avez besoin pour votre prochaine visite.",
+    "languageLabel": "Choisir la langue"
+  },
+  "nav": {
+    "label": "Menu principal",
+    "home": "Accueil",
+    "films": "Films",
+    "outdoor": "Cinéma en plein air",
+    "events": "Événements",
+    "bistro": "Bistrot",
+    "about": "À propos",
+    "contact": "Contact"
+  },
+  "footer": {
+    "navLabel": "Menu de pied de page",
+    "navHeading": "Navigation",
+    "films": "Films",
+    "tickets": "Billets",
+    "bistro": "Bistrot",
+    "events": "Événements",
+    "outdoor": "Cinéma en plein air",
+    "contact": "Contactez-nous",
+    "about": "Qui sommes-nous ?",
+    "socialHeading": "Suivez-nous",
+    "addressHeading": "Nous trouver",
+    "socialLabel": "Réseaux sociaux"
+  }
+}
