@@ -2,72 +2,107 @@
 
 
 .now-showing-section {
-  margin: 32px;
-  width: 95%;
   background-color: $color-bg-light;
-
+  padding: $space-lg $space-md 0;
 }
 
 .now-showing {
   @include flex-center;
   flex-direction: column;
-  gap: 1.5em;
 }
 
 .now-showing-title {
   color: $forest-dark;
-  font-family: $title-font;
   font-size: $font-size-title;
+  margin-bottom: 0;
+  font-weight: $font-weight-regular;
 }
 
-.date-preview {
-  gap:$space-sm;
+.now-showing-date {
   display: flex;
   flex-direction: row;
 }
 
-.date-preview p {
+.now-showing-date span {
   font-size: $font-size-large;
   margin: 5px;
 }
 
-.date-preview button {
+.now-showing-date button {
   color: $forest-dark;
   background-color: $cream;
   font-size: $font-size-large;
   font-family: $title-font;
   border: none;
+  padding: 0.25rem 0.4rem;
   border-radius: $space-lg;
+  white-space: nowrap;
 }
 
-.date-preview button:hover {
+.now-showing-date button:hover {
   color: $ember;
 }
 
-.date-preview button:focus {
+.now-showing-date button:focus {
   color: $forest-dark;
   background-color: $sage;
-  padding: $space-sm $space-md;
 }
 
-.date-preview button:active {
+.now-showing-date button:active {
   color: $cream;
   background-color: $sage;
 }
 
-.now-showing-signpost {
-  bottom: -31.7px;
-  width: 15em;
-  position: relative;
+.now-showing-bottom {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  column-gap: $space-lg;
+  align-self: stretch;
 }
 
-.show-all-button {
+.now-showing-signpost {
+  margin: 0 -5em -0.9em;
+  justify-self: end;
+  align-self: end;
+  display: block;
+  height: 9em;
+  width: auto;
+}
+
+.now-showing-all-button {
+  align-self: center;
   border: 2px solid $forest-dark;
-  padding: $space-sm $space-lg;
+  padding: 0.50rem 1.75rem;
   background: transparent;
   color: $forest-dark;
   font-size: $font-size-base;
   font-weight: $font-weight-bold;
+}
+
+.now-showing-all-button:hover {
+  background-color: $forest-dark;
+  border-color: $forest-dark;
+  color: $cream;
+}
+
+.now-showing-all-button:focus {
+  color: $forest-dark;
+  background-color: $sage;
+}
+
+.now-showing-all-button:active {
+  color: $cream;
+  background-color: $sage;
+}
+
+@include tablet {
+  .now-showing-section {
+  }
+}
+
+@include desktop {
+  .now-showing-section {
+  }
 }
 
 .bistro-section {
