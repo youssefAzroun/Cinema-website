@@ -95,16 +95,6 @@
   background-color: $sage;
 }
 
-@include tablet {
-  .now-showing-section {
-  }
-}
-
-@include desktop {
-  .now-showing-section {
-  }
-}
-
 .bistro-section {
   margin: $space-lg;
   width: 95%;
