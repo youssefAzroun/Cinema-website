@@ -35,7 +35,7 @@ export async function showMoviesNow () {
       return `
         <article class="movie-card">
           <img class="movie-card-image" src="${movie.poster_url}">
-          <h3 class="movie-card-header">
+          <h3 class="movie-card-title">
             <span class="movie-card-title-year">${movie.title} (${movie.release_year})</span>
             <span class="movie-card-title-duration">${formatDuration(movie.duration_minutes)}</span>
           </h3>

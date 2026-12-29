@@ -1,5 +1,79 @@
 @use 'variables' as *;
 
-.movie-card-image {
-  width: 5rem; // just to manage images before styling, change later
+.movies-section {
+  background-color: $cream;
+}
+
+#movie-card-container {
+  width: 100%;
+  @include flex-center;
+  flex-wrap: wrap;
+  row-gap: $space-xl;
+  column-gap: $space-lg;
+  padding: $space-xs;
+}
+
+.movie-card {
+  width: 22rem;
+  @include flex-center;
+  flex-direction: column;
+
+  &-image {
+    width: 100%;
+    aspect-ratio: 2 / 2.8;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: $font-size-small;
+  }
+
+  &-title {
+    margin-top: $space-lg;
+    font-size: $font-size-base;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    
+    &-duration {
+      font-style: italic;
+    }
+  }
+
+  &-description {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 5;
+    line-clamp: 5; 
+    -webkit-box-orient: vertical;
+  }
+
+  &-time-slot {
+    font-weight: $font-weight-bold;
+  }
+
+  &-button {
+    padding: $space-sm $space-md;
+    font-size: $font-size-base;
+    border: none;
+    cursor: pointer;
+    background-color: $wood-dark;
+    color: $cream;
+    border-radius: $font-size-large;
+    font-weight: $font-weight-bold;
+
+    &:hover {
+      color: $cream;
+      background-color: $moss;
+    }
+
+    &:focus {
+      color: $forest-dark;
+      background-color: $sage;
+    }
+
+    &:active {
+      color: $cream;
+      background-color: $ember;
+    }
+  }
 }
