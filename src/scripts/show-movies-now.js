@@ -49,16 +49,3 @@ export async function showMoviesNow () {
     console.error(error);
   }
 }
-const dateButtons = document.querySelectorAll('.now-showing-button');
-
-dateButtons.forEach(button => {
-  button.addEventListener('click', () => {
-    dateButtons.forEach(dateSelection => {
-      if (dateSelection === button) {
-        dateSelection.setAttribute('aria-pressed', 'true');
-        } else {
-          dateSelection.setAttribute('aria-pressed', 'false');
-      }
-    });
-  });
-});
