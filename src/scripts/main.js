@@ -1,7 +1,7 @@
 import '../styles/main.scss';
 import { initMobileMenu } from './mobile-menu.js';
-import { movieCards } from './movie-card.js';
+import { showMoviesNow } from './show-movies-now.js';
 
 initMobileMenu();
 
-window.addEventListener('DOMContentLoaded', movieCards);
+window.addEventListener('DOMContentLoaded', showMoviesNow);
