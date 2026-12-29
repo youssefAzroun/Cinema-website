@@ -28,7 +28,7 @@
   margin: 5px;
 }
 
-.now-showing-date button {
+.now-showing-button {
   color: $forest-dark;
   background-color: $cream;
   font-size: $font-size-large;
@@ -39,17 +39,22 @@
   white-space: nowrap;
 }
 
-.now-showing-date button:hover {
+.now-showing-button:hover {
   color: $ember;
 }
 
-.now-showing-date button:focus {
+.now-showing-button:focus {
   color: $forest-dark;
   background-color: $sage;
 }
 
-.now-showing-date button:active {
+.now-showing-button:active {
   color: $cream;
+  background-color: $sage;
+}
+
+.now-showing-button[aria-pressed="true"] {
+  color: $forest-dark;
   background-color: $sage;
 }
 
