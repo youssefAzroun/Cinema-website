@@ -6,5 +6,4 @@
 - [Roles](docs/roles.md/)
 - [User stories](docs/user-stories.md)
 
-
 - Coming movies: created from the JSON database, screenings starting from February

@@ -410,7 +410,11 @@
       "cast": [
         { "actor_id": 1901, "name": "Werner Herzog", "role": "Self - Narrator" },
         { "actor_id": 1902, "name": "Scott Rowland", "role": "Self - Transportation Dept." },
-        { "actor_id": 1903, "name": "Stefan Pashov", "role": "Self - Philosopher, Forklift Driver" },
+        {
+          "actor_id": 1903,
+          "name": "Stefan Pashov",
+          "role": "Self - Philosopher, Forklift Driver"
+        },
         { "actor_id": 1904, "name": "Doug MacAyeal", "role": "Self - Glaciologist" },
         { "actor_id": 1905, "name": "David Ainley", "role": "Self - Marine Ecologist" }
       ],

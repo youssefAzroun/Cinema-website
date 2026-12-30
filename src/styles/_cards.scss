@@ -34,7 +34,7 @@
     width: 100%;
     display: flex;
     justify-content: space-between;
-    
+
     &-duration {
       font-style: italic;
     }
@@ -44,7 +44,7 @@
     overflow: hidden;
     display: -webkit-box;
     -webkit-line-clamp: 5;
-    line-clamp: 5; 
+    line-clamp: 5;
     -webkit-box-orient: vertical;
   }
 
