@@ -6,9 +6,11 @@ function getWeekday(date) {
 }
 
 function isShowing(screening, date) {
-  return date >= screening.valid_from
-    && date <= screening.valid_to
-    && screening.weekdays.includes(getWeekday(date));
+  return (
+    date >= screening.valid_from &&
+    date <= screening.valid_to &&
+    screening.weekdays.includes(getWeekday(date))
+  );
 }
 
 export async function initDateFilter() {
@@ -23,26 +25,27 @@ export async function initDateFilter() {
   const cards = document.querySelectorAll('#movie-card-container .movie-card');
   const buttons = document.querySelectorAll('.now-showing-button');
 
- function filterBy(button) {
-    buttons.forEach(dateSelection  => {
+  function filterBy(button) {
+    buttons.forEach((dateSelection) => {
       if (dateSelection === button) {
         dateSelection.setAttribute('aria-pressed', 'true');
-        } else {
-          dateSelection.setAttribute('aria-pressed', 'false');
-  }});
+      } else {
+        dateSelection.setAttribute('aria-pressed', 'false');
+      }
+    });
 
     const date = button.dataset.date;
 
     movies.forEach((movie, index) => {
       const card = cards[index];
-      const todays = movie.screenings.filter(screening => isShowing(screening, date));
+      const todays = movie.screenings.filter((screening) => isShowing(screening, date));
       card.hidden = todays.length === 0;
 
       const timeSlot = card.querySelector('.movie-card-time-slot');
 
       if (todays.length > 0) {
         timeSlot.textContent = `${button.textContent.trim()}, kl ${todays[0].start_time}`;
-    }
+      }
     });
   }
   for (const button of buttons) {

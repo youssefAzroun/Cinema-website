@@ -22,14 +22,14 @@ function addScreenings(movies, screenings) {
   return movies;
 }
 
-export async function showMoviesNow () {
+export async function showMoviesNow() {
   const container = document.getElementById('movie-card-container');
-  
+
   try {
     const [movieResponse, screeningResponse] = await Promise.all([
       fetch('/data/movies.json'),
-      fetch('/data/screenings.json')
-    ]); 
+      fetch('/data/screenings.json'),
+    ]);
 
     if (!movieResponse.ok || !screeningResponse.ok) {
       throw new Error(`Kunde inte hämta json-data`);
@@ -37,13 +37,14 @@ export async function showMoviesNow () {
 
     const [movieData, screeningData] = await Promise.all([
       movieResponse.json(),
-      screeningResponse.json()
+      screeningResponse.json(),
     ]);
 
-     const joined = addScreenings(movieData.movies, screeningData.screenings);
-    
-     container.innerHTML = movieData.movies.map(movie => {
-      return `
+    const joined = addScreenings(movieData.movies, screeningData.screenings);
+
+    container.innerHTML = movieData.movies
+      .map((movie) => {
+        return `
         <article class="movie-card">
           <img class="movie-card-image" src="${movie.poster_url}">
           <h3 class="movie-card-header">
@@ -55,7 +56,8 @@ export async function showMoviesNow () {
           <button class="movie-card-button" type="button">Boka Biljetter</button>
         </article>
       `;
-    }).join('');
+      })
+      .join('');
     return joined;
   } catch (error) {
     console.error(error);
