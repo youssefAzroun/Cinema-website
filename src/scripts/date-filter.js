@@ -39,7 +39,11 @@ export async function initDateFilter() {
     movies.forEach((movie, index) => {
       const card = cards[index];
       const todays = movie.screenings.filter((screening) => isShowing(screening, date));
-      card.hidden = todays.length === 0;
+      if (todays.length === 0) {
+        card.style.display = 'none';
+      } else {
+        card.style.display = '';
+      }
 
       const timeSlot = card.querySelector('.movie-card-time-slot');
 
