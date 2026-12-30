@@ -33,6 +33,7 @@
   </head>
   <body>
     <header class="site-header">
+      <img class="header-background" src="/assets/images/home/banner.webp" alt="" />
       <nav class="header-tools" aria-label="Snabbmeny" data-i18n-aria="header.toolsLabel">
         <div class="header-search">
           <button
@@ -64,7 +65,7 @@
               />
             </div>
             <ul class="header-search-results" id="movie-search-results" hidden></ul>
-            <p class="header-search-empty" id="movie-search-empty" hidden>No movies found</p>
+            <p class="header-search-empty" id="movie-search-empty" hidden>Inga filmer hittades</p>
           </form>
         </div>
         <button
@@ -84,36 +85,47 @@
         </button>
       </nav>
 
-      <div class="header-content">
-        <p class="brand-kicker" data-i18n="header.brandKicker">BIOGRAF</p>
-        <h1 data-i18n="header.title">KEBNEKAISE</h1>
+      <div class="header-brand">
+        <a class="header-logo" href="index.html" aria-label="Biograf Kebnekaise startsida">
+          <img src="/assets/images/home/logotype.png" alt="" width="248" height="242" />
+        </a>
+        <div class="header-titles">
+          <p class="brand-kicker" data-i18n="header.brandKicker">BIOGRAF</p>
+          <h1 data-i18n="header.title">KEBNEKAISE</h1>
+        </div>
+      </div>
 
-        <nav
-          class="header-actions"
-          aria-label="Biljetter och filmer"
-          data-i18n-aria="header.actionsLabel"
-        >
-          <button class="header-link" type="button" data-i18n="header.bookTickets">
-            Boka biljetter
-          </button>
-          <button class="header-link" type="button" data-i18n="header.showAllFilms">
-            Visa alla filmer
-          </button>
-        </nav>
+      <nav
+        class="header-actions"
+        aria-label="Biljetter och filmer"
+        data-i18n-aria="header.actionsLabel"
+      >
+        <button class="header-link" type="button" data-i18n="header.bookTickets">
+          Boka biljetter
+        </button>
+        <button class="header-link" type="button" data-i18n="header.showAllFilms">
+          Visa alla filmer
+        </button>
+      </nav>
 
+      <div class="header-bottom">
         <p class="header-description" data-i18n="header.description">
           Välkommen till Biograf Kebnekaise. Här hittar du aktuella filmer, evenemang och allt du
           behöver för nästa biobesök.
         </p>
-      </div>
 
-      <nav class="language-switcher" aria-label="Välj språk" data-i18n-aria="header.languageLabel">
-        <a href="#svenska" lang="sv" aria-current="page">SV</a>
-        <span aria-hidden="true">/</span>
-        <a href="#english" lang="en">EN</a>
-        <span aria-hidden="true">/</span>
-        <a href="#francais" lang="fr">FR</a>
-      </nav>
+        <nav
+          class="language-switcher"
+          aria-label="Välj språk"
+          data-i18n-aria="header.languageLabel"
+        >
+          <a href="#svenska" lang="sv" aria-current="page">SV</a>
+          <span aria-hidden="true">/</span>
+          <a href="#english" lang="en">EN</a>
+          <span aria-hidden="true">/</span>
+          <a href="#francais" lang="fr">FR</a>
+        </nav>
+      </div>
     </header>
 
     <nav class="main-nav" id="main-nav" aria-label="Huvudmeny" data-i18n-aria="nav.label">
