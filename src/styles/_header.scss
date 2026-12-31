@@ -108,7 +108,7 @@
   z-index: 50;
   width: min(28rem, calc(100vw - 2.75rem));
   padding: 1rem;
-  border: 0.0625rem solid rgb(231 228 217 / 16%);
+  border: 0.0625rem solid rgba($color-text, 0.16);
   border-top: 0.1875rem solid $color-accent;
   background: $color-surface;
   box-shadow: 0 1.5rem 3rem rgb(0 0 0 / 42%);
@@ -136,7 +136,7 @@
   width: 100%;
   min-height: 3rem;
   padding: 0.7rem 2.25rem 0.7rem 2.6rem;
-  border: 0.0625rem solid rgb(231 228 217 / 22%);
+  border: 0.0625rem solid rgba($color-text, 0.22);
   background: $color-bg;
   color: $color-text;
   font: inherit;
@@ -179,11 +179,11 @@
   transition: background-color 160ms ease;
 
   & + & {
-    border-top: 0.0625rem solid rgb(231 228 217 / 10%);
+    border-top: 0.0625rem solid rgba($color-text, 0.1);
   }
 
   &:hover {
-    background: rgb(41 44 41 / 55%);
+    background: rgba($color-bg, 0.55);
   }
 }
 
@@ -204,7 +204,7 @@
 
 .header-search-year {
   margin: 0.25rem 0 0;
-  color: rgb(231 228 217 / 72%);
+  color: rgba($color-text, 0.72);
   font-size: 0.8125rem;
   letter-spacing: 0.06em;
 }
@@ -319,7 +319,7 @@
 .header-description {
   max-width: 15.4rem;
   margin: 0;
-  color: rgb(231 228 217 / 82%);
+  color: rgba($color-text, 0.82);
   font-size: 0.72rem;
   line-height: 1.35;
 }
