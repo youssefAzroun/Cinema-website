@@ -10,10 +10,7 @@ initMovieSearch();
 
 const homeMarkup = document.body.innerHTML;
 
-const pages = [
-  { path: '/' },
-  { path: '#startsida' },
-];
+const pages = [{ path: '/' }, { path: '#startsida' }];
 
 function showHome() {
   document.body.innerHTML = homeMarkup;
@@ -31,6 +28,3 @@ function render() {
 
 window.addEventListener('hashchange', render);
 render();
-
-
-
