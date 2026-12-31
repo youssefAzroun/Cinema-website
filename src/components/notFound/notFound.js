@@ -1,4 +1,4 @@
-import './_not-found.scss';
+import '../../styles/_not-found.scss';
 
 export function renderNotFound({ onHome } = {}) {
   document.title = '404 – Sidan hittades inte';
