@@ -31,11 +31,12 @@ function translate(texts, key, applyText) {
   }
 }
 
+// Returns true if the texts were applied, false if the JSON could not be loaded.
 export async function loadTexts(lang = 'sv') {
   const texts = await fetchTexts(lang);
-  // Keep the Swedish HTML text if the JSON could not be loaded.
+  // Keep the current texts if the JSON could not be loaded.
   if (!texts) {
-    return;
+    return false;
   }
 
   document.querySelectorAll('[data-i18n]').forEach((element) => {
@@ -51,4 +52,5 @@ export async function loadTexts(lang = 'sv') {
   });
 
   document.documentElement.lang = lang;
+  return true;
 }
