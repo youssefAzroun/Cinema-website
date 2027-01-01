@@ -146,6 +146,32 @@
     </nav>
 
     <main>
+      <section class="now-showing-section" aria-labelledby="now-showing-title">
+        <article class="now-showing">
+          <h2 class="now-showing-title" id="now-showing-title">Visas nu</h2>
+          <div class="now-showing-date">
+            <button class="now-showing-button" data-date="2026-12-29" aria-pressed="true">
+              <time datetime="2026-12-29">Tis 29 Dec</time>
+            </button>
+            <span aria-hidden="true">|</span>
+            <button class="now-showing-button" data-date="2026-12-30" aria-pressed="false">
+              <time datetime="2026-12-30">Ons 30 Dec</time>
+            </button>
+            <span aria-hidden="true">|</span>
+            <button class="now-showing-button" data-date="2026-12-31" aria-pressed="false">
+              <time datetime="2026-12-31">Tor 31 Dec</time>
+            </button>
+          </div>
+          <section class="movies-section">
+            <div id="movie-card-container"></div>
+          </section>
+          <div class="now-showing-bottom">
+            <img class="now-showing-signpost" src="/assets/images/home/signpost.png" alt="" />
+            <button class="now-showing-all-button">Visa alla filmer</button>
+          </div>
+        </article>
+      </section>
+
       <section class="all-home-sections bistro-section" aria-labelledby="bistro-heading">
         <article class="bistro-card">
           <div class="bistro-card-content">
