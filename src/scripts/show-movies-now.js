@@ -24,11 +24,12 @@ function addScreenings(movies, screenings) {
 
 export async function showMoviesNow() {
   const container = document.getElementById('movie-card-container');
+  const baseUrl = import.meta.env.BASE_URL;
 
   try {
     const [movieResponse, screeningResponse] = await Promise.all([
-      fetch('/data/movies.json'),
-      fetch('/data/screenings.json'),
+      fetch(`${baseUrl}data/movies.json`),
+      fetch(`${baseUrl}data/screenings.json`),
     ]);
 
     if (!movieResponse.ok || !screeningResponse.ok) {
@@ -46,7 +47,7 @@ export async function showMoviesNow() {
       .map((movie) => {
         return `
         <article class="movie-card">
-          <img class="movie-card-image" src="${movie.poster_url}">
+                    <img class="movie-card-image" src="${baseUrl}${movie.poster_url.slice(1)}" alt="Filmaffisch för ${movie.title}">
           <h3 class="movie-card-title">
             <span class="movie-card-title-year">${movie.title} (${movie.release_year})</span>
             <span class="movie-card-title-duration">${formatDuration(movie.duration_minutes)}</span>
