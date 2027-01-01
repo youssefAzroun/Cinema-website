@@ -16,7 +16,6 @@ async function fetchTexts(lang) {
     }
     return await response.json();
   } catch (error) {
-    // eslint-disable-next-line no-console
     console.error(`Could not load texts for "${lang}":`, error);
     return null;
   }
@@ -28,7 +27,6 @@ function translate(texts, key, applyText) {
   if (typeof text === 'string') {
     applyText(text);
   } else {
-    // eslint-disable-next-line no-console
     console.error(`Missing text for key "${key}"`);
   }
 }
