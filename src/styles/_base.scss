@@ -10,6 +10,8 @@
 
 html {
   font-size: 100%;
+  // Stops the page from sliding sideways on a phone.
+  overflow-x: hidden;
 }
 
 body {
